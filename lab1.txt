@@ -1,1 +1,2 @@
 My first laboratory work
+Зміна №1: Цей текст додано через браузер на GitHub.
